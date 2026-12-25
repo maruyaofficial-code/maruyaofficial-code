@@ -107,5 +107,7 @@ More repositories on [GitHub](https://github.com/maruyaofficial-code?tab=reposit
 - **Facebook:** [MaruyaTVPH](https://www.facebook.com/profile.php?id=61584136706351)
 - **Telegram:** [maruyatvph_bot](https://t.me/maruyatvph_bot)
 - **Website:** [maruyatvph.com](https://maruyatvph.com/)
-
+- [maruyatvph.org](https://maruyatvph.org/)
+- [moviepinas.com](https://moviepinas.com/)
+  
 <p align="center"><i>Building lightweight, high-uptime media solutions.</i></p>
